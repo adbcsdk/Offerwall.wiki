@@ -38,7 +38,10 @@ SDK를 사용할 수 없습니다.
 
 # Proguard 설정
 
-<pre>-keep class com.adbc.sdk.reward.ow.** { *; }
+<pre>-keep class a.a.a.a.a.** { *; }
+-dontwarn a.a.a.a.a.**
+
+-keep class com.adbc.sdk.reward.ow.** { *; }
 -dontwarn com.adbc.sdk.reward.ow.**</pre>
 
 <br><br>
