@@ -18,7 +18,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     // adid 사용을 위해 필요
     implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
 
-    implementation 'com.adbc.sdk.reward.ow:Offerwall:1.1@aar'
+    implementation 'com.adbc.sdk.reward.ow:Offerwall:1.3@aar'
 }</code></pre>
 
 <br><br>
@@ -38,10 +38,7 @@ SDK를 사용할 수 없습니다.
 
 # Proguard 설정
 
-<pre>-keep class a.a.a.a.a.** { *; }
--dontwarn a.a.a.a.a.**
-
--keep class com.adbc.sdk.reward.ow.** { *; }
+<pre>-keep class com.adbc.sdk.reward.ow.** { *; }
 -dontwarn com.adbc.sdk.reward.ow.**</pre>
 
 <br><br>
