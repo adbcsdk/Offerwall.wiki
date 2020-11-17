@@ -29,6 +29,7 @@ SDK를 사용할 수 없습니다.
 
 <pre><code>&lt;uses-permission android:name="android.permission.INTERNET"/&gt;
 &lt;uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/&gt;
+&lt;uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/&gt;
 
 &lt;uses-permission android:name="android.permission.GET_ACCOUNTS"/&gt;</code></pre>
 
