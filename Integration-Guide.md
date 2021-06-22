@@ -7,7 +7,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     repositories {
         ...
         maven {
-            url 'https://dl.bintray.com/adbcsdk/Offerwall/'
+            url "http://repo.adbc.io:8081/repository/RewardOfferwall/"
         }
     }
 }</code></pre>
@@ -18,7 +18,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     // adid 사용을 위해 필요
     implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
 
-    implementation 'com.adbc.sdk.reward.ow:Offerwall:1.4@aar'
+    implementation 'com.adbc.sdk.reward.ow:adbc_reward:1.4@aar'
 }</code></pre>
 
 <br><br>
