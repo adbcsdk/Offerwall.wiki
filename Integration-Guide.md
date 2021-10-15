@@ -23,7 +23,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
 
 <br><br>
 
-# 권한 설정
+# AndroidManifest.xml 설정
 개인 식별과 리워드 적립을 위해 아래의 권한이 필요합니다. 권한 설정이 되지 않는 경우
 SDK를 사용할 수 없습니다.
 
@@ -34,6 +34,13 @@ SDK를 사용할 수 없습니다.
 &lt;uses-permission android:name="android.permission.GET_ACCOUNTS"/&gt;</code></pre>
 
 ※ GET_ACCOUNTS 권한의 경우 런타임 시 사용자 동의가 필요한 권한입니다.
+
+※ 구글 정책 변경으로 targetSdkVersion 30 이상 설정 시 아래의 코드를 추가해주세요
+<pre><code>&lt;queries&gt;
+  &lt;intent&gt;
+    &lt;action android:name="android.intent.action.MAIN" /&gt;
+  &lt;/intent&gt;
+&lt;/queries&gt;</code></pre>
 
 <br><br>
 
@@ -83,7 +90,7 @@ SDK 초기화가 완료되면 OfferwallBuilder 객체를 반환합니다.
 <pre>//오퍼월 상단 타이틀 영역 text ( 미입력 시 '무료 충전소' )
 OfferwallBuilder.setTitle(String title);
 
-//광고 참여 시 postback 전송 시 전달될 리퍼러 값 ( 매체 개별적 사용 용도의 값 )
+//광고 참여에 대한 postback 전송 시 전달될 리퍼러 값 ( 매체 개별적 사용 용도의 값 )
 OfferwallBuilder.setReferrer(String referrer);
 
 //오퍼월 호출
