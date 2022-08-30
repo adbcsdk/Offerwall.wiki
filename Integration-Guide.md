@@ -29,18 +29,7 @@ SDK를 사용할 수 없습니다.
 
 <pre><code>&lt;uses-permission android:name="android.permission.INTERNET"/&gt;
 &lt;uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/&gt;
-&lt;uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/&gt;
-
-&lt;uses-permission android:name="android.permission.GET_ACCOUNTS"/&gt;</code></pre>
-
-※ GET_ACCOUNTS 권한의 경우 런타임 시 사용자 동의가 필요한 권한입니다.
-
-※ 구글 정책 변경으로 targetSdkVersion 30 이상 설정 시 아래의 코드를 추가해주세요
-<pre><code>&lt;queries&gt;
-  &lt;intent&gt;
-    &lt;action android:name="android.intent.action.MAIN" /&gt;
-  &lt;/intent&gt;
-&lt;/queries&gt;</code></pre>
+&lt;uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/&gt;</code></pre>
 
 <br><br>
 
