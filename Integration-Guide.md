@@ -7,7 +7,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     repositories {
         ...
         maven {
-            url "http://repo.adbc.io:8081/repository/RewardOfferwall/"
+            url "https://nexus.adbc.io/repository/RewardOfferwall/"
         }
     }
 }</code></pre>
